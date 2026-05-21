@@ -19,14 +19,14 @@ only data the app interacts with.
 
 ### a. Advertising identifier (IDFA)
 
-If you grant permission when iOS asks ("Allow [App Name] to track your
+If you grant permission when iOS asks ("Allow US Citizenship Test to track your
 activity across other companies' apps and websites?"), Google AdMob
 receives your device's advertising identifier in order to deliver
 personalized rewarded video ads. If you decline, you still see ads,
 but they are non-personalized.
 
 You can change this choice at any time in iOS Settings → Privacy &
-Security → Tracking → [App Name].
+Security → Tracking → US Citizenship Test.
 
 ### b. Study data stored on your device
 
@@ -43,8 +43,9 @@ cannot see it. If you delete the app, this data is gone permanently.
 - No analytics or crash-reporting telemetry (the app does not phone
   home).
 - No location data.
-- No contacts, photos, microphone, camera, or any other system
-  permissions besides what is required for the in-app text-to-speech.
+- No microphone, camera, contacts, photos, or any other system
+  permissions. Text-to-speech uses the device speaker only; no
+  microphone access is requested.
 - No data about your USCIS application, immigration status, or
   identity.
 
@@ -87,7 +88,7 @@ that no personal data is stored.
 ## 6. Your rights
 
 - **Opt out of ad tracking**: iOS Settings → Privacy & Security →
-  Tracking → [App Name] → toggle off.
+  Tracking → US Citizenship Test → toggle off.
 - **Manage ad personalization separately**: open the app, go to
   Settings → Privacy & Ads → Manage Ad Preferences.
 - **Delete all your study data**: open the app, go to Settings →
@@ -142,7 +143,7 @@ cả những gì ứng dụng tương tác với.
 
 ### a. Mã định danh quảng cáo (IDFA)
 
-Nếu bạn cho phép khi iOS hỏi ("Cho phép [Tên ứng dụng] theo dõi hoạt
+Nếu bạn cho phép khi iOS hỏi ("Cho phép US Citizenship Test theo dõi hoạt
 động của bạn trên các ứng dụng và trang web của công ty khác?"),
 Google AdMob sẽ nhận được mã định danh quảng cáo của thiết bị nhằm
 hiển thị quảng cáo video có thưởng được cá nhân hóa. Nếu bạn từ chối,
@@ -150,7 +151,7 @@ bạn vẫn xem được quảng cáo, nhưng các quảng cáo đó sẽ không
 nhân hóa.
 
 Bạn có thể thay đổi lựa chọn này bất cứ lúc nào tại Cài đặt iOS →
-Quyền Riêng Tư & Bảo Mật → Theo Dõi → [Tên ứng dụng].
+Quyền Riêng Tư & Bảo Mật → Theo Dõi → US Citizenship Test.
 
 ### b. Dữ liệu học tập lưu trên thiết bị của bạn
 
@@ -169,9 +170,9 @@ này biến mất vĩnh viễn.
 - Không có dữ liệu phân tích hoặc báo cáo lỗi (ứng dụng không gửi
   thông tin về máy chủ nào).
 - Không có dữ liệu vị trí.
-- Không truy cập danh bạ, ảnh, micrô, máy ảnh, hay bất kỳ quyền hệ
-  thống nào khác ngoài những gì cần thiết cho chức năng đọc văn bản
-  thành lời nói trong ứng dụng.
+- Không truy cập micrô, máy ảnh, danh bạ, ảnh, hay bất kỳ quyền hệ
+  thống nào khác. Chức năng đọc văn bản thành lời chỉ sử dụng loa
+  thiết bị; ứng dụng không yêu cầu quyền truy cập micrô.
 - Không có dữ liệu về hồ sơ USCIS, tình trạng nhập cư, hoặc danh tính
   của bạn.
 
@@ -218,7 +219,7 @@ chúng tôi xác nhận rằng không có dữ liệu cá nhân nào được l�
 ## 6. Quyền của bạn
 
 - **Từ chối theo dõi quảng cáo**: Cài đặt iOS → Quyền Riêng Tư & Bảo
-  Mật → Theo Dõi → [Tên ứng dụng] → tắt.
+  Mật → Theo Dõi → US Citizenship Test → tắt.
 - **Quản lý cá nhân hóa quảng cáo riêng biệt**: mở ứng dụng, vào Cài
   Đặt → Quyền Riêng Tư & Quảng Cáo → Quản Lý Tùy Chọn Quảng Cáo.
 - **Xóa toàn bộ dữ liệu học tập của bạn**: mở ứng dụng, vào Cài Đặt →
